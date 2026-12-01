@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35698862/README.md)
 # Evidence database for "Machine Learning for Design and Discovery in Oxide Electronics: Closing the Loop from Composition to Energy-Efficient Devices"
 
 Author: Maurice Tiotsop, University of Louisville School of Medicine
