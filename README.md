@@ -20,4 +20,4 @@ Submitted to: APL Machine Learning (Festschrift in honor of Prof. Judith L. MacM
 CC BY 4.0
 
 ## Citation
-Tiotsop, M. (2026). Evidence database for "Machine Learning for Design and Discovery in Oxide Electronics". Zenodo. DOI: [to be assigned on deposit]
+Tiotsop, M. (2026). Evidence database for "Machine Learning for Design and Discovery in Oxide Electronics". Zenodo.  DOI: 10.5281/zenodo.24727957
